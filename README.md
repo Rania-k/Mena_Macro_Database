@@ -1,4 +1,4 @@
-# Project 1: MENA Macro Database
+# MENA Macro Database & Dashboard
 
 An automated pipeline that **extracts** IMF World Economic Outlook data for Algeria and five MENA peers
 (Morocco, Tunisia, Egypt, Saudi Arabia, UAE), **loads** it into a versioned SQLite database,
