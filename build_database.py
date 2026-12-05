@@ -1,15 +1,5 @@
 """
-Project 1 - MENA Macro Database: automated pipeline from the IMF API to a validated database.
-
-What it does (one command):
-  1. EXTRACT  five World Economic Outlook (WEO) indicators for Algeria and five MENA peers
-              from the IMF DataMapper API; raw replies are saved in data/raw/.
-  2. LOAD     them into a SQLite database (output/mena_macro.db). Each run is stored as a new
-              "vintage", so the database keeps history and revisions between WEO releases are visible.
-  3. VALIDATE coverage, plausible ranges, duplicates and unusual jumps -> output/validation_report.md
-  4. EXPORT   tidy CSVs for Tableau and an Excel workbook (built by make_excel.py).
-
-Usage:
+Project  - MENA Macro Database: automated pipeline from the IMF API to a validated database.
   python build_database.py            # download fresh data from the IMF
   python build_database.py --offline  # rebuild from the saved raw files
 """
