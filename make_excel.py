@@ -8,7 +8,6 @@ Sheets
   Algeria_Profile Algeria's indicators by year + line chart (actuals vs projections marked)
   Validation      the data-quality checks from build_database.py
 
-Run after build_database.py:  python make_excel.py
 """
 from __future__ import annotations
 
